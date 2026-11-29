@@ -1,1 +1,1 @@
-## What did the scarf say to the hat? You go on ahead, I am going to hang around a bit longer.
+## A doll was recently found dead in a rice paddy. It's the only known instance of a nick nack paddy wack.
