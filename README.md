@@ -1,1 +1,1 @@
-## I wanted to be a tailor but I didn't suit the job
+## Why do fish live in salt water? Because pepper makes them sneeze!
