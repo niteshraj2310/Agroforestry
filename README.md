@@ -1,1 +1,1 @@
-## What kind of dog lives in a particle accelerator? A Fermilabrador Retriever.
+## Bought a new jacket suit the other day and it burst into flames. Well, it was a blazer
