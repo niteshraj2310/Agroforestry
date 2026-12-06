@@ -1,3 +1,3 @@
-## What was the pumpkin’s favorite sport?
+## Why do pumpkins sit on people’s porches?
 ## 
-## Squash.
+## They have no hands to knock on the door.
