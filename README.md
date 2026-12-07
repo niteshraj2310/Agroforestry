@@ -1,3 +1,1 @@
-## Why do pumpkins sit on people’s porches?
-## 
-## They have no hands to knock on the door.
+## Americans can't switch from pounds to kilograms overnight. That would cause mass confusion.
