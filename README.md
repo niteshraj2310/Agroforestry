@@ -1,1 +1,1 @@
-## Where do rabbits go after they get married? On a bunny-moon.
+## What did the Dorito farmer say to the other Dorito farmer? Cool Ranch!
