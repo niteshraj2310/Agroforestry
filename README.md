@@ -1,1 +1,1 @@
-## What does a female snake use for support? A co-Bra!
+## "Why do seagulls fly over the ocean?" "Because if they flew over the bay, we'd call them bagels."
