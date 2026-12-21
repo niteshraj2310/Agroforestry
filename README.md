@@ -1,1 +1,1 @@
-## What did the 0 say to the 8? Nice belt.
+## I used to work in a shoe recycling shop. It was sole destroying.
