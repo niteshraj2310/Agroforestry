@@ -1,1 +1,1 @@
-## I used to work in a shoe recycling shop. It was sole destroying.
+## Today a girl said she recognized me from vegetarian club, but I’m sure I’ve never met herbivore.
