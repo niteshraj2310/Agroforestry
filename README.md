@@ -1,1 +1,1 @@
-## Why did the barber win the race? He took a short cut.
+## Why are fish easy to weigh? Because they have their own scales.
