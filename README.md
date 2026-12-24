@@ -1,1 +1,1 @@
-## Sore throats are a pain in the neck!
+## Why did the barber win the race? He took a short cut.
