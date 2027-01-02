@@ -1,1 +1,1 @@
-## Why do ducks make great detectives? They always quack the case.
+## Why did the fireman wear red, white, and blue suspenders? To hold his pants up.
